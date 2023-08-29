@@ -4,4 +4,5 @@ fungus , bacteria , virus
 
 fungi & algae
 
-fungi - death to life, anti inflammatory, cancer, infections
+fungi - death to life, anti inflammatory, cancer, infections,
+        take sugars from tree roots , give back minerals and waters
