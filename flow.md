@@ -24,3 +24,7 @@ Building a flow system of controls , paths
 Converting to a mathematical model
 
 Montessori
+
+learning lessons to balance at home
+Emotions , Finances , People , Heath , Nutrition.... Advancing first aid
+
