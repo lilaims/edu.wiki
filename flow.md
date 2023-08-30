@@ -18,4 +18,9 @@ what does enzymes do in beer production
 Enzymes - improve the overall taste and also speed up the fermentation process.
 Yeast - convert cereal-derived sugars into ethanol and CO2.
 
+>>Why does it lead to intoxication | Why does it give you strength
+
+Building a flow system of controls , paths 
+Converting to a mathematical model
+
 Montessori
