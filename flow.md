@@ -8,3 +8,14 @@ fungi - death to life, anti inflammatory, cancer, infections,
         take sugars from tree roots , give back minerals and waters
 
 250-300GB for 5 ppl in one month
+
+Activity to ask the questions 
+Video how to make beer/bread
+To make beer/bread
+what does yeast do in beer production
+what does enzymes do in beer production
+
+Enzymes - improve the overall taste and also speed up the fermentation process.
+Yeast - convert cereal-derived sugars into ethanol and CO2.
+
+Montessori
