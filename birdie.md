@@ -1,8 +1,16 @@
 Parrots , 
-Crows 
+Crows ,
+Pigeons
 
-Hens
-Peacocks
+Hens , 
+Peacocks ,
+Swans
+
+Sparrow
 
 size of birds
 bird families
+
+____________________________________
+
+Squirrels
